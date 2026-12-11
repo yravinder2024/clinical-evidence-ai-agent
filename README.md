@@ -299,3 +299,25 @@ The project implements output validation checks to improve the reliability, cons
 - The overall validation pass rate was 95%.
 
 These checks help identify responses with missing content, structural issues, citation inconsistencies, or insufficient evidence traceability.
+
+
+### Targeted Citation Repair Evaluation
+
+A targeted reference repair workflow was evaluated to check whether citations in generated clinical answers corresponded to retrieved evidence.
+
+| Validation Metric | Result |
+|---|---:|
+| Questions Evaluated | 20 |
+| Citation Consistency | 95% |
+| Evidence Traceability | 95% |
+| Questions Passing Both Checks | 19 / 20 |
+| Questions with Remaining Issues | 1 |
+
+### Key Findings
+
+- 19 out of 20 questions passed both citation consistency and evidence traceability checks.
+- Q12 retained an unretrieved PMID reference (`279571`).
+- The validation process checks whether cited PubMed identifiers are supported by retrieved evidence.
+- The remaining failure identifies an area for further improvement in reference validation and repair.
+
+Evaluation data: `results/guardrails/targeted-repair/targeted_repair_citation_validation.csv`.
