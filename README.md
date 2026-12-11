@@ -131,3 +131,26 @@ The retrieval system was evaluated using five metrics: Precision, Pooled Recall,
 - MiniLM demonstrated stronger overall ranking quality based on NDCG.
 
 These results show that MiniLM was the stronger retrieval model in this experiment.
+
+
+## Cross-Encoder Reranking Evaluation
+
+A Cross-Encoder reranking experiment was conducted to evaluate whether reranking retrieved passages could improve ranking quality.
+
+### MiniLM vs. Cross-Encoder
+
+| Metric | MiniLM | Cross-Encoder |
+|---|---:|---:|
+| Precision@10 | 0.8650 | 0.8650 |
+| Pooled Recall@10 | 0.6820 | 0.6820 |
+| MRR@10 | **1.0000** | 0.9750 |
+| NDCG@10 | 0.9436 | **0.9545** |
+| Hit Rate@10 | 1.0000 | 1.0000 |
+
+### Key Findings
+
+- Cross-Encoder improved NDCG@10 from 0.9436 to 0.9545.
+- Precision, pooled recall, and hit rate remained unchanged.
+- MRR@10 decreased slightly from 1.0000 to 0.9750.
+- Reranking provided a modest improvement in overall ranking quality, but did not improve every metric.
+
