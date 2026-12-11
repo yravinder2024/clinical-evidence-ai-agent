@@ -108,3 +108,26 @@ flowchart TD
 
 For the detailed architecture, see [architecture.md](docs/architecture.md).
 
+
+## Retrieval Evaluation Results
+
+The retrieval system was evaluated using five metrics: Precision, Pooled Recall, Mean Reciprocal Rank (MRR), Normalized Discounted Cumulative Gain (NDCG), and Hit Rate.
+
+### Embedding Model Comparison
+
+| Metric | MiniLM | PubMedBERT |
+|---|---:|---:|
+| Precision | **0.8650** | 0.5050 |
+| Pooled Recall | **0.6820** | 0.3624 |
+| MRR | **1.0000** | 0.7417 |
+| NDCG | **0.8650** | 0.4149 |
+| Hit Rate | **1.0000** | 0.9500 |
+
+### Key Findings
+
+- MiniLM achieved higher precision and pooled recall than PubMedBERT.
+- MiniLM achieved an MRR of 1.00, indicating that the first relevant result appeared at rank 1 for every evaluated query.
+- MiniLM achieved a 100% hit rate across the evaluation queries.
+- MiniLM demonstrated stronger overall ranking quality based on NDCG.
+
+These results show that MiniLM was the stronger retrieval model in this experiment.
