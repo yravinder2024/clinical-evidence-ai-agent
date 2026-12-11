@@ -211,3 +211,18 @@ The dataset contains:
 These judgments provide a common relevance reference for evaluating the quality of retrieved clinical evidence across different retrieval strategies.
 
 The dataset is available at `results/manual-evaluation/three_strategy_pooled_relevance_grades.csv`.
+
+
+### Supplementary Relevance Judgments
+
+Additional relevance judgments were recorded to address missing relevance grades in the evaluation dataset.
+
+This supplementary dataset includes:
+- Clinical questions and topics.
+- PubMed article identifiers and titles.
+- Retrieved evidence passages.
+- Human-assigned relevance grades on a 0–3 scale.
+
+These additional judgments support more complete relevance-based evaluation of the retrieval experiments.
+
+Dataset: `results/manual-evaluation/three_strategy_missing_relevance_grades_graded.csv`
