@@ -154,3 +154,26 @@ A Cross-Encoder reranking experiment was conducted to evaluate whether reranking
 - MRR@10 decreased slightly from 1.0000 to 0.9750.
 - Reranking provided a modest improvement in overall ranking quality, but did not improve every metric.
 
+
+## Retrieval Strategy Comparison
+
+Three retrieval strategies were evaluated to investigate how query expansion and hybrid retrieval affect clinical evidence discovery.
+
+### Strategy Performance
+
+| Metric | Original | Hybrid | Topic-Expanded |
+|---|---:|---:|---:|
+| Precision@10 | 0.8650 | 0.9150 | **0.9250** |
+| Recall@10 | 0.5778 | 0.6177 | **0.6248** |
+| MRR@10 | **1.0000** | 0.9750 | 0.9750 |
+| NDCG@10 | 0.7651 | 0.8318 | **0.8451** |
+| Hit Rate@10 | 1.0000 | 1.0000 | 1.0000 |
+
+### Key Findings
+
+- Topic-Expanded retrieval achieved the highest Precision@10, Recall@10, and NDCG@10.
+- Hybrid retrieval improved precision, recall, and NDCG compared with the Original strategy.
+- Original retrieval achieved the highest MRR@10 of 1.00.
+- All three strategies achieved a 100% hit rate.
+
+Topic expansion provided the strongest overall balance of retrieval quality across the evaluated metrics.
