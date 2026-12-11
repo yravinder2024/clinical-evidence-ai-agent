@@ -226,3 +226,28 @@ This supplementary dataset includes:
 These additional judgments support more complete relevance-based evaluation of the retrieval experiments.
 
 Dataset: `results/manual-evaluation/three_strategy_missing_relevance_grades_graded.csv`
+
+
+## RAG Answer Quality Evaluation
+
+The generated answers were manually evaluated across five dimensions using a 1–5 scoring scale.
+
+### Evaluation Results
+
+| Evaluation Dimension | Average Score |
+|---|---:|
+| Relevance | **4.75 / 5** |
+| Completeness | 3.75 / 5 |
+| Faithfulness | 3.70 / 5 |
+| Citation Support | 3.85 / 5 |
+| Clarity | 3.85 / 5 |
+
+### Key Findings
+
+- Relevance achieved the highest average score of 4.75/5.
+- Completeness scored 3.75/5, indicating room for improvement in answer coverage.
+- Faithfulness scored 3.70/5, highlighting the importance of stronger evidence grounding.
+- Citation support scored 3.85/5.
+- Clarity achieved an average score of 3.85/5.
+
+These results help identify areas for improving the quality, reliability, and evidence grounding of generated clinical answers.
