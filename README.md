@@ -10,30 +10,54 @@ The system uses a large PubMed article collection, semantic retrieval, Retrieval
 
 ## Key Features
 
-- **PubMed Data Collection:** Collects and preprocesses biomedical research articles.
-- **Semantic Search:** Generates dense vector embeddings for clinical research passages.
-- **Information Retrieval Evaluation:** Compares retrieval models using standard ranking metrics.
-- **Retrieval-Augmented Generation:** Uses retrieved research evidence to support generated answers.
-- **Advanced RAG:** Explores query classification, scope filtering, and reranking.
-- **PEFT/LoRA:** Investigates parameter-efficient fine-tuning techniques.
-- **Guardrails and Evaluation:** Focuses on answer reliability, evidence grounding, and system validation.
+- **PubMed Data Collection:** Collects and preprocesses biomedical research articles from PubMed.
+- **Semantic Retrieval:** Generates dense embeddings for biomedical text passages and indexes them using FAISS.
+- **Embedding Model Comparison:** Evaluates MiniLM and PubMedBERT for clinical evidence retrieval.
+- **Retrieval Strategies:** Experiments with original, hybrid, and topic-expanded retrieval.
+- **Cross-Encoder Reranking:** Evaluates reranking to improve the ordering of retrieved evidence.
+- **Retrieval-Augmented Generation:** Generates answers using retrieved biomedical evidence.
+- **Advanced RAG:** Explores query intent classification and clinical scope filtering.
+- **Answer Evaluation:** Evaluates relevance, completeness, faithfulness, citation support, and clarity.
+- **Citation Validation:** Checks citation consistency and evidence traceability.
+- **Guardrails:** Implements structural and evidence-related output validation.
+- **PEFT/LoRA Experiments:** Investigates parameter-efficient fine-tuning techniques.
 
 ## Technology Stack
 
-- Python
-- Google Colab
-- Hugging Face Transformers
-- Sentence Transformers
-- FAISS
-- LangChain / LlamaIndex
-- PEFT / LoRA
-- Guardrails AI
-- PubMed / NCBI
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Development Environment | Google Colab |
+| Data Processing | NumPy, Pandas |
+| Biomedical Data | PubMed / NCBI |
+| Embeddings | Sentence Transformers, Hugging Face |
+| Vector Search | FAISS |
+| Language Models | Hugging Face Transformers |
+| RAG Frameworks | LangChain, LlamaIndex |
+| Fine-Tuning | PEFT, LoRA |
+| Validation | Guardrails AI |
+| Evaluation | Precision, Recall, MRR, NDCG, Hit Rate, Manual Evaluation |
+
+## Dataset
+
+The main project corpus contains:
+
+| Dataset Component | Count |
+|---|---:|
+| PubMed Articles | 24,814 |
+| Processed Text Chunks | 56,937 |
+
+The collected articles are cleaned and divided into smaller text passages to support embedding generation and evidence retrieval.
+
+The project uses PubMed biomedical literature as its primary evidence source.
+
+The full dataset, processed chunks, vector indexes, and model artifacts are not included in this public repository because of their size. The notebooks document the data collection and processing workflow.
 
 ## Repository Structure
 
 ```text
 clinical-evidence-ai-agent/
+│
 ├── notebooks/
 │   ├── 01_Data_Collection_and_Preprocessing.ipynb
 │   ├── 02_Embedding_and_Retrieval_Evaluation.ipynb
@@ -41,38 +65,99 @@ clinical-evidence-ai-agent/
 │   ├── 04_Advanced_RAG_and_Reranking.ipynb
 │   ├── 05_PEFT_LoRA_Finetuning.ipynb
 │   └── 06_Guardrails_and_Agent_Evaluation.ipynb
+│
 ├── results/
+│   ├── retrieval/
+│   ├── reranking/
+│   ├── retrieval-strategies/
+│   ├── manual-evaluation/
+│   ├── rag-evaluation/
+│   └── guardrails/
+│
 ├── docs/
-├── README.md
-└── .gitignore
+│   └── architecture.md
+│
+├── .gitignore
+├── requirements.txt
+└── README.md
 ```
+
+The `notebooks/` directory contains the implementation and experiments. The `results/` directory contains evaluation outputs, while `docs/` contains supporting project documentation.
 
 ## Evaluation
 
-The project evaluates retrieval and answer-generation performance using metrics such as:
+The project includes quantitative and manual evaluation of retrieval, reranking, RAG answer quality, citation consistency, and output validation.
 
-- Precision@K
-- Recall@K
+Evaluation metrics include:
+
+- Precision@K and Recall@K
 - Mean Reciprocal Rank (MRR)
-- Normalized Discounted Cumulative Gain (nDCG)
+- Normalized Discounted Cumulative Gain (NDCG)
 - Hit Rate
-- Answer relevance
-- Faithfulness
-- Citation accuracy
+- Manual relevance judgments
+- Answer relevance, completeness, and faithfulness
+- Citation consistency and evidence traceability
 
-Detailed evaluation outputs will be added to the `results/` directory.
+Evaluation results, comparison tables, and supporting datasets are available in the `results/` directory.
+
+See the evaluation sections below for detailed experimental results.
 
 ## Project Status
 
-This project is under active development. The notebooks document the implementation and experimentation process, including retrieval evaluation, advanced RAG techniques, fine-tuning experiments, and guardrails.
+The project has implemented and documented the following components:
+
+- PubMed data collection and preprocessing.
+- Biomedical text chunking and embedding generation.
+- FAISS-based evidence retrieval.
+- Embedding model comparison.
+- Retrieval strategy experiments.
+- Cross-Encoder reranking evaluation.
+- RAG answer generation and manual quality evaluation.
+- Citation validation and evidence traceability checks.
+- Guardrails and output validation experiments.
+
+PEFT/LoRA experiments are documented separately as part of the project's fine-tuning exploration.
+
+The interactive RAG workflow is still under development and is not included among the published notebooks.
+
+This repository is an evolving applied AI/ML project, with further work focused on retrieval quality, answer faithfulness, citation reliability, and reproducibility.
+
+## Reproducibility and Setup
+
+The project notebooks were developed using Google Colab.
+
+To explore the project:
+
+1. Clone or download this repository.
+2. Open the notebooks in the `notebooks/` directory.
+3. Open the notebooks using Google Colab.
+4. Install the required dependencies.
+5. Follow the notebook execution order, beginning with data collection and preprocessing.
+
+The notebooks are organized in the following sequence:
+
+1. Data Collection and Preprocessing
+2. Embedding and Retrieval Evaluation
+3. RAG Pipeline
+4. Advanced RAG and Reranking
+5. PEFT/LoRA Fine-Tuning
+6. Guardrails and Agent Evaluation
+
+**Note:** The complete dataset, FAISS indexes, and model checkpoints are not distributed in this repository. Some notebooks require downloading data, configuring access to external services, or running computationally intensive experiments. Results may vary depending on the runtime environment and dependency versions.
 
 ## Disclaimer
 
-This project is for educational and research purposes only. It is not intended to provide medical advice, diagnosis, or treatment recommendations.
+This project is intended for educational and research purposes only.
+
+It is not a medical device and has not been clinically validated. Generated outputs may contain incomplete, inaccurate, or unsupported information.
+
+The system must not be used as a substitute for professional medical advice, diagnosis, or treatment. Clinical decisions should always be made by qualified healthcare professionals using appropriate evidence and patient-specific assessment.
 
 ## Author
 
-Developed as an applied AI/ML project exploring biomedical information retrieval and evidence-grounded language models.
+Developed as an applied AI/ML project exploring biomedical information retrieval, Retrieval-Augmented Generation, and evidence-grounded language models.
+
+The project demonstrates practical experimentation with information retrieval, NLP, LLM workflows, model evaluation, and output validation.
 
 
 
@@ -177,6 +262,23 @@ Three retrieval strategies were evaluated to investigate how query expansion and
 - All three strategies achieved a 100% hit rate.
 
 Topic expansion provided the strongest overall balance of retrieval quality across the evaluated metrics.
+
+## Experimental Scope and Interpretation
+
+The project evaluates multiple components of the evidence retrieval and answer-generation pipeline through separate experiments.
+
+These experiments include:
+
+- Embedding model comparison between MiniLM and PubMedBERT.
+- Cross-Encoder reranking of retrieved passages.
+- Comparison of Original, Hybrid, and Topic-Expanded retrieval strategies.
+- Manual relevance assessment of retrieved biomedical evidence.
+- Manual evaluation of generated RAG answers.
+- Citation consistency and evidence traceability validation.
+
+Metrics should be interpreted within their respective experiments because the evaluation configurations and ranking approaches differ.
+
+The results represent experimental observations on the project's evaluation questions and corpus. They should not be interpreted as clinical validation or evidence of suitability for real-world medical decision-making.
 
 
 ## Manual Relevance Evaluation
