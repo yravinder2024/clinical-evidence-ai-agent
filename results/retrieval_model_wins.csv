@@ -1,0 +1,6 @@
+metric,MiniLM_wins,PubMedBERT_wins,ties,total_questions
+precision,18,0,2,20
+pooled_recall,18,0,2,20
+mrr,9,0,11,20
+ndcg,20,0,0,20
+hit_rate,1,0,19,20
