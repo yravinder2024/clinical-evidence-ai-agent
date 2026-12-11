@@ -251,3 +251,27 @@ The generated answers were manually evaluated across five dimensions using a 1â€
 - Clarity achieved an average score of 3.85/5.
 
 These results help identify areas for improving the quality, reliability, and evidence grounding of generated clinical answers.
+
+
+## Citation Validation
+
+Citation validation was performed across 20 clinical questions to assess whether generated answer citations correctly matched the supplied evidence references.
+
+### Validation Results
+
+| Validation Metric | Result |
+|---|---:|
+| Questions Evaluated | 20 |
+| Citation-Consistent Questions | 19 |
+| Citation Consistency Rate | **95%** |
+| Questions with Citation Issues | 1 |
+| Questions with No Citation Issues | 19 |
+
+### Key Findings
+
+- 19 out of 20 questions passed citation consistency validation.
+- No citation issues were detected in 19 questions.
+- Q12 contained one citation outside the supplied evidence and one missing reference.
+- The validation process checks citation consistency, missing references, unused references, and citations outside the evidence set.
+
+These results demonstrate the implementation of citation validation while also identifying cases requiring further improvement.
