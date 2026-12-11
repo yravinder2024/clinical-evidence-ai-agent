@@ -177,3 +177,22 @@ Three retrieval strategies were evaluated to investigate how query expansion and
 - All three strategies achieved a 100% hit rate.
 
 Topic expansion provided the strongest overall balance of retrieval quality across the evaluated metrics.
+
+
+## Manual Relevance Evaluation
+
+In addition to automated retrieval metrics, manual relevance evaluation was conducted to assess the quality of retrieved clinical evidence.
+
+### Evaluation Process
+
+- Evaluated retrieved passages against clinical questions.
+- Recorded article metadata, PubMed IDs, and retrieved text chunks.
+- Compared retrieval results from MiniLM and PubMedBERT.
+- Assigned manual relevance grades on a 0–3 scale.
+- Recorded retrieval ranks and similarity scores for further analysis.
+
+### Evaluation Purpose
+
+Manual relevance judgments provide an additional way to assess whether retrieved passages address the clinical question, beyond relying exclusively on embedding similarity scores.
+
+The graded evaluation data is available in the `results/manual-evaluation/` directory.
