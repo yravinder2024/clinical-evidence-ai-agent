@@ -275,3 +275,27 @@ Citation validation was performed across 20 clinical questions to assess whether
 - The validation process checks citation consistency, missing references, unused references, and citations outside the evidence set.
 
 These results demonstrate the implementation of citation validation while also identifying cases requiring further improvement.
+
+
+## Guardrails and Output Validation
+
+The project implements output validation checks to improve the reliability, consistency, and traceability of generated clinical answers.
+
+### Validation Results
+
+| Validation Check | Pass Rate |
+|---|---:|
+| Non-Empty Responses | **100%** |
+| Output Structure | **100%** |
+| Citation Consistency | 95% |
+| Evidence Traceability | 95% |
+| Overall Pass Rate | **95%** |
+
+### Key Findings
+
+- All generated responses passed non-empty response validation.
+- All generated responses passed output structure validation.
+- Citation consistency and evidence traceability each achieved a 95% pass rate.
+- The overall validation pass rate was 95%.
+
+These checks help identify responses with missing content, structural issues, citation inconsistencies, or insufficient evidence traceability.
