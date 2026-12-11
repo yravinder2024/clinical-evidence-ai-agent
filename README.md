@@ -321,3 +321,21 @@ A targeted reference repair workflow was evaluated to check whether citations in
 - The remaining failure identifies an area for further improvement in reference validation and repair.
 
 Evaluation data: `results/guardrails/targeted-repair/targeted_repair_citation_validation.csv`.
+
+
+### Targeted Reference Repair and Answer Generation
+
+The targeted repair workflow produces structured clinical answers using retrieved PubMed evidence.
+
+Each generated answer includes:
+
+- **Summary:** A concise response to the clinical question.
+- **Evidence and findings:** Key findings supported by PubMed citations.
+- **Limitations and uncertainties:** Discussion of evidence gaps and limitations.
+- **References:** A list of cited PubMed articles.
+
+The generated answers are stored alongside their clinical topics and retrieved PubMed identifiers.
+
+This workflow combines evidence-grounded answer generation with citation validation and reference traceability.
+
+Dataset: `results/guardrails/targeted-repair/rag_answers_targeted_reference_repair.csv`.
