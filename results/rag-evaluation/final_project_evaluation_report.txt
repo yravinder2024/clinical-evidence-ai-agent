@@ -1,0 +1,15 @@
+CLINICAL EVIDENCE AI AGENT
+============================================================
+
+project: Clinical Evidence AI Agent
+total_evaluation_questions: 20
+total_rag_answers: 20
+citation_consistent_answers: 19
+citation_inconsistent_answers: 1
+citation_consistency_rate: 0.95
+average_relevance: 4.75
+average_completeness: 3.75
+average_faithfulness: 3.7
+average_citation_support: 3.85
+average_clarity: 3.85
+overall_answer_quality: 3.98

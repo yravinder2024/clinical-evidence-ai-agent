@@ -1,0 +1,2 @@
+project,total_evaluation_questions,total_rag_answers,citation_consistent_answers,citation_inconsistent_answers,citation_consistency_rate,average_relevance,average_completeness,average_faithfulness,average_citation_support,average_clarity,overall_answer_quality
+Clinical Evidence AI Agent,20,20,19,1,0.95,4.75,3.75,3.7,3.85,3.85,3.98
