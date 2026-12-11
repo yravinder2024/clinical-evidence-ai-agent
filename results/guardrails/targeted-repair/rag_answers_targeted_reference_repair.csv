@@ -1,0 +1,374 @@
+question_id,generated_answer,topic,retrieved_pmids
+Q01,"### Summary
+Contemporary clinical guidelines for penile cancer emphasize early diagnosis, consistent primary management with organ-preserving complete resection of the primary tumor and infested lymph nodes, and centralization of treatment in specialized centers for better outcomes. The guidelines also recommend dynamic sentinel node biopsy for clinically lymph node negative patients with >pT1G1 tumors. The management of metastatic lymph nodes is a subject of ongoing research, with advances in minimally invasive staging techniques.
+
+### Evidence and findings
+- Early diagnosis is crucial for a curative approach [PMID: 41649557]
+- Organ-preserving complete resection of the primary tumor and infested lymph nodes is a basic prerequisite for a curative treatment [PMID: 41649557]
+- Centralization of penile cancer management in academic and supra-regional centers is associated with better survival outcomes [PMID: 32740139]
+- Dynamic sentinel node biopsy (DSNB) is offered to clinically lymph node negative patients with >pT1G1 tumors [PMID: 40970680]
+- The management of metastatic lymph nodes is a subject of ongoing research [PMID: 28115191]
+
+### Limitations and uncertainties
+- The retrieved evidence does not provide enough information to assess limitations in the management of metastatic lymph nodes [PMID: 28115191]
+
+### References
+- [PMID: 28115191] Penile Cancer: Contemporary Lymph Node Management.
+- [PMID: 32740139] Volume outcome relationship in penile cancer: a systematic review.
+- [PMID: 40970680] The Swedish national guidelines on penile cancer.
+- [PMID: 41649557] [Current diagnostics and treatment of penile cancer].",Penile cancer,41649557;20674691;32740139;21679992;40970680;23704237;28115191;20691886
+Q02,"### Summary
+Excimer laser coronary atherectomy (ELCA) is a well-established therapy in contemporary percutaneous coronary intervention (PCI) for treating a wide spectrum of complex coronary lesions, such as thrombotic lesions, severe calcific lesions, non-crossable or non-expandable lesions, chronic occlusions, stent under-expansion, and stent restenosis [PMID: 34995700], PMID: 40588859, PMID: 30413345, PMID: 33158754, PMID: 43057604, PMID: 29588701, PMID: 33863837, PMID: 40417733]. The technology has been demonstrated to be effective in simplifying complex PCI procedures and is commonly used for patients with in-stent restenosis, stent under-expansion, balloon uncrossable lesions, and chronic total occlusions [PMID: 34995700], PMID: 33158754, PMID: 43057604].
+
+### Evidence and findings
+- The use of ELCA has been demonstrated to be effective in treating a wide spectrum of complex coronary lesions [PMID: 34995700], PMID: 40588859, PMID: 30413345, PMID: 33158754, PMID: 43057604, PMID: 29588701, PMID: 33863837, PMID: 40417733].
+- ELCA is commonly used for patients with in-stent restenosis, stent under-expansion, balloon uncrossable lesions, and chronic total occlusions [PMID: 34995700], PMID: 33158754, PMID: 43057604].
+- The ACCELERATE Registry, a prospective multicenter observational study, examined procedural, in-hospital, and long-term clinical outcomes in a consecutive cohort of patients treated with ELCA for complex coronary lesions [PMID: 40588859].
+- The modification of complex coronary lesions with excimer laser has been shown to be useful for patients with acute coronary syndrome, chronic total occlusion, or under-expanded stents [PMID: 30413345].
+- ELCA is the only device that vaporizes the atherosclerotic plaques or modifies underlying plaque located underneath to a hard tissue, such as severe calcification or a stent [PMID: 30413345].
+
+### Limitations and uncertainties
+The retrieved pass
+
+### References
+- [PMID: 29588701] Coronary Intervention with the Excimer Laser: Review of the Technology and Outcome Data.
+- [PMID: 30413345] Simple percutaneous coronary interventions using the modification of complex coronary lesion with excimer laser.
+- [PMID: 33158754] Excimer Laser Atherectomy in Percutaneous Coronary Intervention: A Contemporary Review.
+- [PMID: 33863837] Contemporary use of excimer laser in percutaneous coronary intervention with indications, procedural characteristics, complications and outcomes in a university teaching hospital.
+- [PMID: 34995700] Excimer laser technology in percutaneous coronary interventions: Cardiovascular laser society's position paper.
+- [PMID: 40417733] Excimer laser coronary atherectomy in severely calcified lesions: time to bust the myth.
+- [PMID: 40588859] Clinical Outcomes of Percutaneous Coronary Intervention Using Excimer Laser Coronary Atherectomy for Complex Coronary Lesions: The ACCELERATE Registry.
+- [PMID: 43057604] Excimer Laser Coronary Atherectomy in the Current Era of Complex Percutaneous Coronary Intervention: New Insights From the ACCELERATE (eAst siCily exCimEr LasER ATherEctomy) Registry.",Coronary atherectomy,34995700;40588859;30413345;33158754;43057604;29588701;33863837;40417733
+Q03,"### Summary
+The responsibilities of nursing professionals in heart and lung transplantation are evolving to meet the increasing complexity of the field. Nurses are working in a variety of roles, often in collaboration with multidisciplinary teams, to manage pre- and post-transplantation issues [PMID: 25680682]. There is a growing emphasis on the roles and guidelines for education, certification, licensure, and staffing levels of transplant nurses to support them working at the fullest extent of their education and licensure [PMID: 25680682]. Advanced Practice Registered Nurses (APRNs), including Advanced Nurse Practitioners (ANPs), are playing significant roles, particularly in managing higher-acuity candidates and recipients [PMID: 43055710].
+
+### Evidence and findings
+- The role of nurses in cardiothoracic transplantation has evolved over the last 25 years [PMID: 25680682].
+- Transplant nurses work in a variety of roles in collaboration with multidisciplinary teams to manage complex pre- and post-transplantation issues [PMID: 25680682].
+- There is a lack of clarity and consistency regarding required qualifications to practice transplant nursing, delineation of roles, and adequate levels of staffing [PMID: 25680682].
+- Thoracic transplantation has become increasingly complex, with new donor technologies, higher-acuity candidates, and recipients resulting in expanding clinical demands and placing significant pressure on transplant coordinators (TCs) and APRNs [PMID: 43055710].
+- Advanced Practice Registered Nurses (APRNs), including Advanced Nurse Practitioners (ANPs), are playing significant roles, particularly in managing higher-acuity candidates and recipients [PMID: 43055710].
+
+### Limitations and uncertainties
+The retrieved evidence does not provide enough information to assess specific limitations in the evolution of nursing professionals' responsibilities in heart and lung transplantation.
+
+### References
+- [PMID: 25680682] Adult cardiothoracic transplant nursing: an ISHLT consensus document on the current adult nursing practice in heart and lung transplantation.
+- [PMID: 43055710] Statement from the International Society for Heart and Lung Transplantation (ISHLT) Consensus Conference on the Evolving Role of Nursing Professionals in Thoracic Transplantation.",Thoracic transplantation,25680682;43055710;40660943;42228965;22548992;30153182;25055590
+Q04,"### Summary
+Medical imaging plays a significant role in evaluating and monitoring chronic liver disease and its complications. Ultrasound, with high-frequency transducers and Doppler, is the first modality of choice for guiding diagnosis, biopsy, and follow-up during treatment [PMID: 20432008]. Magnetic Resonance Imaging (MRI) is useful for parenchyma and nodule characterization, biliary tract evaluation, and in problem-solving situations [PMID: 20432008], PMID: 34243927]. Computed Tomography (CT) has made progress and replaced angiography for diagnostic purposes [PMID: 20432008]. MRI, with diffusion-weighted imaging, hepatobiliary contrast enhancement, and perfusion, can assess hepatic fibrosis noninvasively [PMID: 28624924]. Volumetric measurements of the liver and spleen can correlate with fibrosis staging, clinical outcomes, and mortality [PMID: 38886297].
+
+### Evidence and findings
+- Ultrasound is the first modality of choice for guiding diagnosis, biopsy, and follow-up during treatment [PMID: 20432008].
+- MRI is useful for parenchyma and nodule characterization, biliary tract evaluation, and in problem-solving situations [PMID: 20432008], PMID: 34243927].
+- CT has made great progress and has replaced angiography for diagnostic purposes [PMID: 20432008].
+- MRI, with diffusion-weighted imaging, hepatobiliary contrast enhancement, and perfusion, can assess hepatic fibrosis noninvasively [PMID: 28624924].
+- Volumetric measurements of the liver and spleen can correlate with fibrosis staging, clinical outcomes, and mortality [PMID: 38886297].
+
+### Limitations and uncertainties
+The retrieved passages do not provide enough information to assess the limitations and uncertainties associated with the use of medical imaging in evaluating and monitoring chronic liver disease and its complications.
+
+### References
+- [PMID: 20432008] Paediatric chronic liver diseases: how to investigate and follow up? Role of imaging in the diagnosis of fibrosis.
+- [PMID: 28624924] Evaluation of hepatic fibrosis: a review from the society of abdominal radiology disease focus panel.
+- [PMID: 34243927] Errors and Misinterpretations in Imaging of Chronic Liver Diseases.
+- [PMID: 38886297] The impact of hepatic and splenic volumetric assessment in imaging for chronic liver disease: a narrative review.",Chronic liver disease,20432008;34243927;43055695;24226293;32370979;36040526;28624924;38886297
+Q05,"### Summary
+The main considerations for early intervention and management of psoriasis according to expert consensus, as suggested by the retrieved evidence, include determining what constitutes ""early"" intervention for psoriasis, whether the intervention should be considered for patients with early disease or for selected subsets based on risk stratification, defining success for early intervention, and basing adoption of early and effective intervention on high-level evidence [PMID: 36530901]. Additionally, guidelines for optimizing patient care can be provided by expert consensus [PMID: 28244153]. The importance of regular monitoring of disease severity, patients' quality of life, and assessment of other clinically relevant conditions is emphasized [PMID: 24815425].
+
+### Evidence and findings
+- The term ""early"" intervention for psoriasis is not clearly defined [PMID: 36530901].
+- Expert consensus can provide helpful guidelines for optimizing patient care [PMID: 28244153].
+- Regular monitoring of disease severity, patients' quality of life, and assessment of other clinically relevant conditions are mandatory to closely follow the disease course [PMID: 24815425].
+
+### Limitations and uncertainties
+- The retrieved evidence does not provide enough information to determine what constitutes ""early"" intervention for psoriasis based on specific timeframes or criteria.
+- The evidence does not explicitly state whether the intervention should be considered for patients with early disease or for selected subsets based on risk stratification.
+- The evidence does not provide enough information to define success for early intervention.
+- The evidence does not explicitly state whether adoption of early and effective intervention should be based on high-level evidence.
+
+### References
+- [PMID: 24815425] Psoriasis: to treat or to manage?
+- [PMID: 28244153] Italian guidelines on the systemic treatments of moderate-to-severe plaque psoriasis.
+- [PMID: 36530901] Early intervention in psoriasis: Where do we go from here?",Psoriasis,36530901;28244153;22486764;39355754;39583219;24815425;25588061
+Q06,"### Summary
+Continuous glucose monitoring (CGM) can support people with type 2 diabetes who use basal insulin by improving glycemic control. This is demonstrated by a significant reduction in HbA1c levels observed in patients using CGM compared to controls at 3 months [PMID: 39738725]. Additionally, improvements in time in range and reductions in time above certain glucose thresholds were noted [PMID: 39738725].
+
+### Evidence and findings
+- A study evaluating the impact of CGM use on glycemic control in patients with type 2 diabetes not using insulin and those using basal but not bolus insulin in a primary care setting found a significantly greater reduction in HbA1c (-0.62%, p < 0.01) compared with matched controls at 3 months (n = 182) [PMID: 39738725].
+- Improvements in time in range (39.7-61.9%, p < 0.0001), time > 180 mg/dL (60.1-37.9%, p < 0.001), and time > 250 mg/dL (27.6-8.5) were observed [PMID: 39738725].
+
+### Limitations and uncertainties
+The retrieved evidence does not provide information on the long-term effects of CGM use in people with type 2 diabetes using basal insulin.
+
+### References
+- [PMID: 39738725] Continuous glucose monitoring among adults with type 2 diabetes receiving noninsulin or basal insulin therapy in primary care.",Type 2 diabetes,39738725;28639756;39228534;41192933;34077499;38308405;42564649;34962151
+Q07,"### Summary
+Screening for infections in organ donors and recipients prior to solid organ transplantation is crucial to identify and address infection risks. This process involves evaluating infection exposure risk based on social history, offering vaccinations, and considering certain microbiologically proven infections in the recipient, especially early after transplant [PMID: 39012585]. The pretransplant period is an important time to evaluate infection risks, and there has been increased attention to donor and recipient risks for geographically associated infections, such as endemic fungal infections and flaviviruses [PMID: 31290846]. Diagnosing infections in a timely manner can help guide treatment and additional testing [PMID: 31290846]. Donor-derived infections continue to occur despite standard organ donor screening, and these infections can be challenging to diagnose and manage [PMID: 23714339]. Absolute prevention of the transmission of donor-derived infections in organ transplantation is not possible, but improvements in screening technologies will enhance the safety of transplantation in the future [PMID: 25178971].
+
+### Evidence and findings
+- Screening for infections prior to solid organ transplantation is important to evaluate infection exposure risk based on social history and to offer vaccinations [PMID: 31290846].
+- One of the major changes in the past few years has been increased utilization of increased Public Health Service risk, HIV positive, and hepatitis C-positive donors [PMID: 31290846].
+- There has also been increased attention to donor and recipient risks for geographically associated infections, such as endemic fungal infections and flaviviruses [PMID: 31290846].
+- Donor-derived infections continue to occur in spite of standard organ donor screening [PMID: 23714339].
+- These infections can be challenging to diagnose and manage for a treating physician [PMID: 23714339].
+- Absolute prevention of the transmission of donor-derived infections in organ transplantation is not possible [PMID: 25178971].
+- Improvements in screening technologies will enhance the safety of transplantation in the future [PMID: 25178971].
+- Certain microbiologically proven infections in the recipient, especially early after transplant, characteristics of the donor or their management that suggest potential exposure to or infection with specific pathogens prior to organ procurement, and select clinical syndromes that occur in the post-transplant period may warrant expedited consideration and evaluation of donor-derived infection [PMID: 39012585].
+
+### Limitations and uncertainties
+The retrieved evidence does not provide enough information to assess limitations in the screening and management strategies for donor-derived infections.
+
+### References
+- [PMID: 23714339] Diagnostic and management strategies for donor-derived infections.
+- [PMID: 25178971] Donor-derived infection--the challenge for transplant safety.
+- [PMID: 31290846] Screening of donors and recipients for infections prior to solid organ transplantation.
+- [PMID: 39012585] Clinical approach to donor-derived infection in solid organ transplant recipients.",Transplant infections,31290846;23714339;25178971;39012585;31870646;32001103;24476053;20466280
+Q08,"### Summary
+The 2026-2027 influenza, RSV, and SARS-CoV-2 immunization recommendations cover nonpregnant, immunocompetent adults 19 years and older and health care personnel [PMID: 43062879]. RSV vaccine recommendations by the US Centers for Disease Control (CDC) for adults were first issued in 2023, and uptake among older adults (≥ 65 years) enrolled in Medicare Advantage was higher in the 2023/2024 season compared with the 2024/2025 season [PMID: 42872881]. The Advisory Committee on Immunization Practices (ACIP) in the United States recommends routine annual influenza vaccination for all persons aged ≥6 months who do not have contraindications [PMID: 34448800].
+
+### Evidence and findings
+- The 2026-2027 influenza, RSV, and SARS-CoV-2 immunization recommendations for nonpregnant, immunocompetent adults and health care personnel are provided in [PMID: 43062879].
+- RSV vaccine uptake among older adults (≥ 65 years) enrolled in Medicare Advantage was higher in the 2023/2024 season compared with the 2024/2025 season [PMID: 42872881].
+- The Advisory Committee on Immunization Practices (ACIP) in the United States recommends routine annual influenza vaccination for all persons aged ≥6 months who do not have contraindications [PMID: 34448800].
+
+### Limitations and uncertainties
+The retrieved evidence does not provide information on RSV vaccine recommendations for adults other than those enrolled in Medicare Advantage.
+
+### References
+- [PMID: 34448800] Prevention and Control of Seasonal Influenza with Vaccines: Recommendations of the Advisory Committee on Immunization Practices, United States, 2021-22 Influenza Season.
+- [PMID: 42872881] RSV vaccine uptake among Medicare Advantage enrollees: August 2023 to December 2024.
+- [PMID: 43062879] 2026-2027 Influenza, RSV, and SARSCoV-2 Immunization Recommendations for Nonpregnant, Immunocompetent Adults and Health Care Personnel.",Immunization,34448800;42872881;43062879;38116046;41409420;23354183;41766454;36343700
+Q09,"### Summary
+Liver biopsy is used in the evaluation of liver disease, abnormal liver tests, and liver masses. It is integral for the diagnosis and management of chronic and acute liver disease, assessment of liver fibrosis, and the differential diagnosis of liver lesions [PMID: 37536881], PMID: 26875802, PMID: 22541698, PMID: 26874689, PMID: 34163263, PMID: 28081862, PMID: 21167433]. However, non-invasive techniques are changing the way clinicians use liver biopsy [PMID: 34163263], PMID: 21167433].
+
+### Evidence and findings
+- Liver biopsy is used for the diagnosis, assessment, and management of chronic and acute liver disease [PMID: 37536881].
+- Liver biopsy is used for the evaluation of liver fibrosis in various etiologies of liver disease [PMID: 37536881].
+- Liver biopsy is an integral part of the evaluation of liver disease, including diffuse and focal liver disease [PMID: 26875802].
+- The differential diagnosis of a liver mass requires understanding of the clinical and imaging features of liver lesions, and decisions regarding specific imaging modalities, the use of liver biopsy, therapeutic options, and appropriate follow-up are determined by the presentation of the lesion and associated patient characteristics [PMID: 22541698].
+- Liver biopsy is used for the diagnosis and staging of liver disease, and for the identification of associated diseases and complications [PMID: 21167433].
+- Liver biopsy remains essential for the diagnosis and management of many disorders affecting the liver [PMID: 34163263].
+
+### Limitations and uncertainties
+- The biopsy procedure itself is associated with a low risk of harm to the patient and cost to the health services; samples may not be adequate and are subject to sampling variation [PMID: 34163263].
+- Interpretation often depends on the skill of the pathologist [PMID: 34163263].
+- Sensitivity and specificity is not always adequate for diagnosis or management using serological or imaging techniques [PMID: 34163263].
+
+### References
+- [PMID: 21167433] [Liver biopsy: Which role in patient management?].
+- [PMID: 22541698] Evaluation of liver lesions.
+- [PMID: 26874689] Histological Assessment of NAFLD.
+- [PMID: 26875802] Liver biopsy: past, present and future.
+- [PMID: 28081862] Getting the Most Out of Liver Biopsy.
+- [PMID: 34163263] The Need for Alternatives to Liver Biopsies: Non-Invasive Analytics and Diagnostics.
+- [PMID: 37536881] How Hepatologists Use Liver Biopsy in the Evaluation of Liver Disease?",Liver biopsy,37536881;26875802;22541698;26874689;34163263;42801947;28081862;21167433
+Q10,"### Summary
+The major challenges and clinical considerations in preventing and managing postoperative delirium after cardiac surgery include the high incidence of delirium, ranging from 14% to more than 50%, depending on patient population and operative complexity [PMID: 43057642]. Delirium is associated with prolonged mechanical ventilation, extended intensive care unit and hospital stay, long-term cognitive decline, and increased mortality [PMID: 43057642]. Risk factors for delirium include reduced cognitive performance, higher comorbidity, and higher age [PMID: 28561177]. The pathophysiology of delirium is complex, involving neuroinflammation, neurotransmitter imbalance, and endothelial dysfunction [PMID: 40398532]. Early screening using tools like the Confusion Assessment Method for the Intensive Care Unit (CAM-ICU) is recommended [PMID: 40398532].
+
+### Evidence and findings
+- The incidence of postoperative delirium after cardiac surgery ranges from 14% to more than 50% [PMID: 43057642].
+- Delirium is associated with prolonged mechanical ventilation, extended intensive care unit and hospital stay, long-term cognitive decline, and increased mortality [PMID: 43057642].
+- Risk factors for delirium include reduced cognitive performance, higher comorbidity, and higher age [PMID: 28561177].
+- The pathophysiology of delirium is complex, involving neuroinflammation, neurotransmitter imbalance, and endothelial dysfunction [PMID: 40398532].
+- Early screening using tools like the Confusion Assessment Method for the Intensive Care Unit (CAM-ICU) is recommended [PMID: 40398532].
+
+### Limitations and uncertainties
+The retrieved evidence does not provide enough information to assess the limitations of the studies.
+
+### References
+- [PMID: 28561177] [Risk Factors for Postoperative Delirium after Cardiac Surgery].
+- [PMID: 40398532] Contemporary Prevention and Management of Postoperative Delirium in Cardiac Surgery Patients.
+- [PMID: 43057642] International Expert Consensus Statement on Contemporary Prevention and Management of Postoperative Delirium in Cardiac Surgery.",Postoperative delirium,43057642;32892821;26158535;22311257;28561177;37229376;40398532;22917823
+Q11,"### Summary
+The decisions about initiating and discontinuing artificial renal support in patients with acute kidney injury (AKI) are influenced by various considerations. These include the etiology and trajectory of AKI, the patient's clinical status, response to conservative therapy, comorbidities, severity of illness, trajectory of kidney function, urine output, requirements for fluid balance, and solute removal (PMID: 43050617, 34461167, 42148865, 21517990, 26867084, 25999063). The debate over early versus delayed initiation of artificial renal support continues, with recent evidence favoring an individualized approach (PMID: 43050617, 34461167, 42148865, 21517990, 26867084, 25999063). The timing of discontinuation is also complex, with no clear guidelines, and decisions should be made in conjunction with a multidisciplinary team (PMID: 21517990, 25999063).
+
+### Evidence and findings
+- The initiation and discontinuation of artificial renal support in AKI patients is a challenge [PMID: 43050617].
+- The debate over early versus delayed initiation continues, with recent evidence favoring an individualized approach (PMID: 43050617, 34461167, 42148865, 21517990, 26867084, 25999063).
+- The decision should be made in conjunction with a multidisciplinary team (PMID: 21517990, 25999063).
+- The factors that influence the decision include the etiology and trajectory of AKI, the patient's clinical status, response to conservative therapy, comorbidities, severity of illness, trajectory of kidney function, urine output, requirements for fluid balance, and solute removal (PMID: 43050617, 34461167, 42148865, 21517990, 26867084, 25999063).
+- The criteria used to stop dialysis when renal function improved include, in decreasing order of importance, resolution in oliguria and resolution of oligoanuria (PMID: 26867084, 25999063).
+
+### Limitations and uncertainties
+- The retrieved evidence does not provide enough information to assess the limitations of the individualized approach to AKI management.
+- The retrieved evidence
+
+### References
+- [PMID: 21517990] Withholding and withdrawing renal support in acute kidney injury.
+- [PMID: 26867084] Duration of anuria predicts recovery of renal function after acute kidney injury requiring continuous renal replacement therapy.
+- [PMID: 43050617] Position Statement of the Brazilian Society of Nephrology on the initiation and interruption of artificial renal support in patients with acute kidney injury.",Acute kidney injury,43050617;34461167;21517990;35112293;42148865;22578673;26867084;25999063
+Q12,"### Summary
+The challenges influencing anticoagulation decisions for atrial fibrillation (AF) in adults with advanced chronic kidney disease (CKD) are complex. The prevalence of AF and the risk of stroke increase with age and CKD. While large randomized controlled trials in the general population support the use of anticoagulation to reduce stroke risk in AF, data in the non-dialysis-dependent and dialysis-dependent CKD populations are limited to observational studies, which demonstrate conflicting results regarding the risk-benefit profile of anticoagulation [PMID: 27742825], PMID: 27957157, PMID: 23095103, PMID: 26721651, PMID: 34247756, PMID: 31648714, PMID: 27957055]. The paradoxical increase in bleeding and thromboembolism that is observed in CKD further complicates decision-making on the use of anticoagulation [PMID: 27742825], PMID: 27957157, PMID: 23095103, PMID: 26721651, PMID: 34247756, PMID: 31648714]. The optimal stroke prevention strategy in patients with AF and severe CKD remains uncertain [PMID: 34247756], PMID: 31648714].
+
+### Evidence and findings
+- The prevalence of AF and the risk of stroke display an age-related increase in the CKD population [PMID: 27742825].
+- Data in the non-dialysis-dependent and dialysis-dependent CKD populations are limited to observational studies, which demonstrate conflicting results regarding the risk-benefit profile of anticoagulation [PMID: 27742825], PMID: 27957157, PMID: 23095103, PMID: 26721651, PMID: 34247756, PMID: 31648714].
+- Patients with CKD have a higher risk of stroke, with more than half having a CHADS2 score ≥ 2 [PMID: 27957157].
+- Anticoagulation has been shown to significantly decrease embolic stroke risk, however bleeding complications such as hemorrhagic stroke is twofold higher with warfarin [PMID: 27957157].
+- The paradoxical increase in bleeding and thromboembolism that is observed in CKD further complicates decision-making on the use of anticoagulation [PMID: 27742825], PMID: 279571
+
+### References
+- [PMID: 23095103] Anticoagulation in atrial fibrillation and co-existent chronic kidney disease: efficacy versus safety.
+- [PMID: 26721651] The Quandary of Oral Anticoagulation in Patients With Atrial Fibrillation and Chronic Kidney Disease.
+- [PMID: 27742825] Atrial fibrillation and chronic kidney disease: struggling through thick and thin.
+- [PMID: 27957055] Management of Atrial Fibrillation in Patients With Kidney Disease.
+- [PMID: 27957157] Understanding and Managing Atrial Fibrillation in Patients with Kidney Disease.
+- [PMID: 31648714] Anticoagulation in Concomitant Chronic Kidney Disease and Atrial Fibrillation: JACC Review Topic of the Week.
+- [PMID: 34247756] Atrial Fibrillation in Patients with Chronic Kidney Disease.",Atrial fibrillation and kidney disease,27742825;27957157;23095103;26721651;40275792;34247756;31648714;27957055
+Q13,"### Summary
+
+The evidence passages discuss various approaches for screening, early identification, diagnosis, and prevention of drug-induced kidney injury. These approaches include the use of biomarkers for detection and prediction of drug-induced kidney injury, understanding the mechanisms of drug-induced nephrotoxicity, and implementing preventative and therapeutic strategies to mitigate injury.
+
+### Evidence and findings
+
+1. The use of biomarkers for the prediction and detection of acute kidney injury is discussed, with six specific markers mentioned for detecting drug-induced kidney injury [PMID: 28674842].
+2. A 6R framework is presented to identify and manage drug-induced kidney injury, including risk recognition, response, renal support, rehabilitation, and research [PMID: 28372552].
+3. Eight novel renal safety biomarkers have been well characterized and qualified for preclinical drug safety screening, with some used to detect or predict proximal tubular injury [PMID: 23017937].
+4. Drug-induced nephrotoxicity tends to occur more frequently in patients with intravascular volume depletion, diabetes, congestive heart failure, chronic kidney disease, and sepsis [PMID: 26468475].
+5. The mechanisms and prevention strategies for some drugs that are commonly used clinically and have the possibility of inducing acute and chronic kidney injuries are discussed [PMID: 29119923].
+6. FDA-qualified drug-induced kidney injury biomarkers can enhance early detection and enable more sensitive and/or specific monitoring of nephrotoxicity [PMID: 41277262].
+
+### Limitations and uncertainties
+
+The evidence passages do not provide enough information to assess the limitations and uncertainties associated with the use of biomarkers for drug-induced kidney injury detection and prediction.
+
+### References
+- [PMID: 23017937] Qualified kidney biomarkers and their potential significance in drug safety evaluation and prediction.
+- [PMID: 26468475] Drug-induced renal disorders.
+- [PMID: 28372552] The 6R's of drug induced nephrotoxicity.
+- [PMID: 28674842] Clinical Relevance and Predictive Value of Damage Biomarkers of Drug-Induced Kidney Injury.
+- [PMID: 29119923] Drug-Induced Nephrotoxicity: Pathogenic Mechanisms, Biomarkers and Prevention Strategies.
+- [PMID: 41277262] Biomarkers of Drug-Induced Kidney Injury: Use in Clinical Trials and Recent Examples of Impact on Drug Development.",Drug-induced kidney injury,28674842;28372552;23017937;41277262;26468475;21348296;29119923
+Q14,"### Summary
+The 2026 clinical practice guideline for diagnosis and treatment of primary membranous nephropathy in adults focuses on standardizing current diagnostic and therapeutic approaches, providing evidence-based guidance, and adopting the Grading of Recommendations Assessment, Development and Evaluation (GRADE) framework to evaluate the quality of evidence and strength of recommendations [PMID: 42773989].
+
+### Evidence and findings
+The guideline is developed by the National Clinical Research Center for Kidney Diseases in response to substantial progress made in the diagnosis, treatment, and management of membranous nephropathy both domestically and internationally, and a growing body of new evidence [PMID: 42773989].
+
+### Limitations and uncertainties
+The retrieved evidence does not provide information about specific diagnostic or treatment recommendations included in the guideline.
+
+### References
+- [PMID: 42773989] [Guideline for the diagnosis, treatment and management of membranous nephropathy (2026 edition)].",Membranous nephropathy,42773989;33799372;37957455;42365808;27535699;38978879;36967636;36439574
+Q15,"### Summary
+The 2026 NCCN colon cancer guidelines include recommendations for pretreatment DPYD testing to decrease the risk of severe fluoropyrimidine toxicity [PMID: 43019762]. The guidelines also update adjuvant therapy of nonmetastatic colon cancer based on the results of recent clinical trials, and reorganize the systemic therapies for advanced or metastatic disease based on biomarker status, highlighting changes to the treatment recommendations for BRAF V600E mutation-positive disease [PMID: 43019762].
+
+### Evidence and findings
+The 2026 NCCN guidelines include recommendations for pretreatment DPYD testing to decrease the risk of severe fluoropyrimidine toxicity [PMID: 43019762]. The guidelines also update adjuvant therapy of nonmetastatic colon cancer based on the results of recent clinical trials [PMID: 43019762]. The systemic therapies for advanced or metastatic disease are reorganized based on biomarker status, with changes to the treatment recommendations for BRAF V600E mutation-positive disease [PMID: 43019762].
+
+### Limitations and uncertainties
+The retrieved evidence does not provide information on specific updates to the guidelines for other biomarkers or treatment strategies.
+
+### References
+- [PMID: 43019762] NCCN Guidelines® Insights: Colon Cancer, Version 3.2026.",Colon cancer,36108264;43019762;29632055;33724754;23411381;23667203;35668003
+Q16,"### Summary
+Geriatric assessment and shared decision-making play crucial roles in cancer care for older adults. Comprehensive geriatric assessment (CGA) is a multidisciplinary, multidomain process that helps identify frailty, which is associated with increased mortality in older cancer patients (PMID: 31059337, 38944778, 38429115, 24381746, 35599169, 26321648, 26779363). CGA is used to optimize cancer treatment and overall management, identify health problems not usually detected in routine oncologic screening, perform non-oncologic interventions, and modify the cancer treatment plan (PMID: 38944778, 38429115, 24381746, 35599169). Shared decision-making is supported by the collaboration between geriatricians, oncologists, and surgeons to help assess and support older people with cancer [PMID: 31059337].
+
+### Evidence and findings
+- Comprehensive geriatric assessment (CGA) is a multidisciplinary, multidomain process that helps identify frailty in older cancer patients (PMID: 31059337, 38944778, 38429115, 24381746, 35599169).
+- CGA is a strong predictor of adverse events in geriatric oncology patients [PMID: 38944778].
+- CGA is recommended in oncology practice for many reasons: to identify health problems not usually detected in routine oncologic screening, to perform non-oncologic interventions, and to modify the cancer treatment plan [PMID: 38944778].
+- CGA is the gold standard in geriatric oncology for identifying patients at high risk for adverse outcomes and optimizing cancer treatment and overall management [PMID: 38944778].
+- Shared decision-making is supported by the collaboration between geriatricians, oncologists, and surgeons to help assess and support older people with cancer [PMID: 31059337].
+
+### Limitations and uncertainties
+- The retrieved evidence does not provide information on the specific tools used for CGA or the time required for its completion.
+- The evidence does not specify the exact percentage of older cancer patients who benefit from CGA and shared decision-making.
+
+### References
+- [PMID: 31059337] Geriatric oncology: assessing the needs of older people with cancer.
+- [PMID: 38944778] [Frailty assessment in geriatric oncology.].",Older adult oncology,31059337;38944778;38429115;24381746;35599169;22985809;26321648;26779363
+Q17,"### Summary
+Posttransplant cytomegalovirus (CMV) infection is difficult to manage, particularly when infection is refractory or resistant to treatment, due to the development of genetic mutations in the virus that confer resistance to standard antiviral therapy, the challenges in confirming resistance, and the associated worse patient outcomes, prolonged hospitalization, and increased healthcare costs.
+
+### Evidence and findings
+- Management of resistant and refractory CMV infections after transplantation is a significant contributor to post-transplant morbidity and mortality [PMID: 39225411].
+- Post-transplant CMV disease can be almost completely avoided by current infection control procedures, but some patients can develop clinically resistant CMV infections [PMID: 34652633].
+- Among patients who received anti-CMV drugs due to CMV reactivation, only 8.5% exhibited refractory CMV infection, and only one patient exhibited a mutation associated with the anti-CMV drug resistance [PMID: 34652633].
+- The Transplant Associated Virus Infections Forum has produced an updated version of definitions of resistant and refractory CMV infections that incorporates recent knowledge with the aim of supporting clinical research and drug development [PMID: 39041385].
+- Clinical providers are often faced with challenging and complicated CMV infections that require multiple courses of antiviral therapies [PMID: 39066247].
+- Refractory or resistant CMV infections are more commonly encountered in HCT recipients when compared with resistant CMV infections [PMID: 31567572].
+
+### Limitations and uncertainties
+- The retrieved evidence does not provide enough information to assess the limitations of the studies.
+
+### References
+- [PMID: 31567572] Resistant or refractory cytomegalovirus infections after hematopoietic cell transplantation: diagnosis and management.
+- [PMID: 34652633] Incidence of refractory cytomegalovirus infection after allogeneic hematopoietic stem cell transplantation.
+- [PMID: 39041385] Consensus Definitions of Cytomegalovirus (CMV) Infection and Disease in Transplant Patients Including Resistant and Refractory CMV for Use in Clinical Trials: 2024 Update From the Transplant Associated Virus Infections Forum.
+- [PMID: 39066247] Refractory/Resistant Cytomegalovirus Infection in Transplant Recipients: An Update.
+- [PMID: 39225411] Management of resistant and refractory cytomegalovirus infections after transplantation.",Cytomegalovirus after transplantation,39225411;34652633;39041385;38650316;42986777;39066247;39746704;31567572
+Q18,"### Summary
+The adult Crohn's disease guideline addresses medical, endoscopic, and surgical management areas, including indications for surgery, results of surgery, predictive factors of recurrence and morbidity, complications requiring surgical treatment, the manner in which they are solved, and postoperative evolution. Specific surgical procedures mentioned include ileocecal resection, segmental enterectomies, right ileo-hemicolectomy, ileotransverse anastomosis, exploratory laparotomy, and exploratory laparoscopy.
+
+### Evidence and findings
+- Surgical treatment of Crohn's disease: indications, results and predictive factors of recurrence and morbidity. [PMID: 26644097]
+  - The most common indication for surgical treatment in Crohn's disease in the series was stenosis, and ileocecal resection was the most performed surgery.
+
+- The surgical treatment for Crohn's disease. [PMID: 23958086]
+  - The study assessed Crohn's disease from the point of view of the complications requiring surgical treatment, the manner in which they are solved, and the postoperative evolution.
+
+- The role of surgery in Crohn's disease: a retrospective analysis from a single hospital. [PMID: 21159589]
+  - The most common indication for surgery was bowel obstruction, and the most frequent procedures were ileocolic resection in 12 (39%) patients and small bowel resection in 10 (32%) patients.
+
+- The surgical treatment for Crohn's disease. [PMID: 23958086]
+  - The study included 11 patients who underwent 13 surgical interventions, with segmental enterectomies being among the procedures performed.
+
+- Proposed clinical operative synoptic report for ileocolic resection for Crohn's disease. [PMID: 38174661]
+  - The study proposed a synoptic report for ileocolic Crohn's resections, which includes details such as the type of resection, the presence of complications, and the postoperative course.
+
+- Crohn's disease management: conclusions of a comparative study between UK and Romania. [PMID: 24157111]
+  - The study compared preoperative and postoperative treatments, including follow-up, in patients with Crohn's disease from Romania and the UK who underwent surgery.
+
+- Short and medium term results of the surgical management of ileocecal Crohn's disease. [PMID: 24157111]
+  - The study evaluated endoscopic, clinical, and surgical recurrence of CD after surgery in patients who underwent ileocecal resection for ileocolic disease.
+
+- Surgery in Crohn’s disease. [PMID:
+
+### References
+- [PMID: 21159589] The role of surgery in Crohn's disease: a retrospective analysis from a single hospital.
+- [PMID: 23958086] The surgical treatment for Crohn's disease.
+- [PMID: 24157111] Crohn's disease management: conclusions of a comparative study between UK and Romania.
+- [PMID: 26644097] Surgical treatment of Crohn's disease: indications, results and predictive factors of recurrence and morbidity.
+- [PMID: 38174661] Proposed clinical operative synoptic report for ileocolic resection for Crohn's disease.",Crohn's disease,26644097;23958086;21159589;38174661;24157111;37358089;40575820
+Q19,"### Summary
+Adults with grade 3 or 4 gliomas have a variety of palliative care needs, including physical, psychological, social, and spiritual needs, as well as caregiver's burden and needs [PMID: 36582795], 33066030, 29393189, 42863456, 28357650, 35192120, 25468232]. These needs are often unattended, and there is limited evidence to guide their management [PMID: 35192120].
+
+### Evidence and findings
+- Patients with glioma present a high variety of palliative care needs, including physical, psychological, social, and spiritual needs, as well as caregiver's burden and needs [PMID: 36582795].
+- Patients with high-grade glioma experience highly intrusive symptoms, cognitive and functional decline, and emotional and existential distress throughout the disease course [PMID: 35192120].
+- Family caregivers of people with glioblastoma report low utilization of palliative care services, limited discussions about palliative care with members of the healthcare team, and unmet supportive care needs, particularly related to physical and emotional support, symptom management, and treatment side effect management [PMID: 42863456].
+- Clinicians dealing with patients affected by malignant brain tumors are frequently involved in providing palliative and supportive care, particularly at the end of life [PMID: 29393189].
+- Patients with glioblastoma and brain metastases and their caregivers have a high symptom burden and multiple supportive needs, with the most relevant symptoms being drowsiness, tiredness, and low well-being [PMID: 28357650].
+
+### Limitations and uncertainties
+The retrieved evidence does not provide enough information to assess the limitations of the studies.
+
+### References
+- [PMID: 28357650] Screening for symptom burden and supportive needs of patients with glioblastoma and brain metastases and their caregivers in relation to their use of specialized palliative care.
+- [PMID: 29393189] Palliative and Supportive Care of Patients with Intracranial Glioma.
+- [PMID: 35192120] Easing the Journey-an Updated Review of Palliative Care for the Patient with High-Grade Glioma.
+- [PMID: 36582795] Palliative care for patients with glioma: A recent scientometric analysis of the Web of Science in 2022.
+- [PMID: 42863456] Family Caregivers of People Living With Glioblastoma Report Low Palliative Care Utilization and Limited Discussions About Palliative Care With Members of the Healthcare Team: A Cross-Sectional Survey Study.",Palliative care,36582795;33066030;29393189;42863456;28357650;35192120;25468232
+Q20,"### Summary
+The scope of the ABC8 international consensus guidelines for managing advanced breast cancer across different breast cancer subtypes includes recommendations for the best management options for patients with inoperable locally advanced or metastatic breast cancer, based on the best available evidence or expert opinion when a higher level of evidence is lacking. The guidelines cover the needs of the person living with advanced breast cancer, including but also beyond the main therapeutic recommendations. The guidelines are updated every few years at the ABC international consensus conferences, which take place in Lisbon, Portugal.
+
+### Evidence and findings
+- The 8th International consensus guidelines for the management of advanced breast cancer (ABC8 guidelines) [PMID: 42893682] provide recommendations on how to best manage patients with advanced breast cancer (inoperable locally advanced or metastatic), of all breast cancer subtypes.
+- The guidelines are based on the best available evidence or on expert opinion when a higher level of evidence is lacking [PMID: 42893682].
+- The guidelines aim to cover the needs of the person living with advanced breast cancer, including but also beyond the main therapeutic recommendations [PMID: 42893682].
+- The ABC5 Consensus [PMID: 32231503] focused on developments and study results in the treatment of patients with hormone receptor-positive/HER2-negative breast cancer as well as precision medicine.
+- The ABC2 Consensus [PMID: 24803888] focused on inoperable, locally advanced breast cancer.
+- The ABC 1 guidelines [PMID: 22425534] were developed at the 1st international Consensus Conference for Advanced Breast Cancer (ABC 1).
+- The ABC guidelines 6 and 7 [PMID: 38896983] provide the main recommendations on how to best manage patients with advanced breast cancer (inoperable locally advanced or metastatic), of all breast cancer subtypes, as well as palliative and supportive care.
+
+### Limitations and uncertainties
+The retrieved evidence does not provide enough information to assess the limitations and uncertainties of the ABC8 international consensus guidelines.
+
+### References
+- [PMID: 22425534] 1st International consensus guidelines for advanced breast cancer (ABC 1).
+- [PMID: 24803888] Second International Consensus Conference on Advanced Breast Cancer (ABC2), Lisbon, 11/09/2013: The German Perspective.
+- [PMID: 32231503] International Consensus Conference for Advanced Breast Cancer, Lisbon 2019: ABC5 Consensus - Assessment by a German Group of Experts.
+- [PMID: 38896983] 6th and 7th International consensus guidelines for the management of advanced breast cancer (ABC guidelines 6 and 7).
+- [PMID: 42893682] 8th International consensus guidelines for the management of advanced breast cancer (ABC8 guidelines).",Advanced breast cancer,42893682;32231503;24803888;22425534;38896983;42994133;33987419;41614081
