@@ -196,3 +196,18 @@ In addition to automated retrieval metrics, manual relevance evaluation was cond
 Manual relevance judgments provide an additional way to assess whether retrieved passages address the clinical question, beyond relying exclusively on embedding similarity scores.
 
 The graded evaluation data is available in the `results/manual-evaluation/` directory.
+
+
+### Pooled Relevance Judgments
+
+A pooled relevance dataset was created to support the comparison of the Original, Hybrid, and Topic-Expanded retrieval strategies.
+
+The dataset contains:
+- Clinical questions and associated topics.
+- Retrieved PubMed articles and text passages.
+- PubMed identifiers and article titles.
+- Human-assigned relevance grades on a 0–3 scale.
+
+These judgments provide a common relevance reference for evaluating the quality of retrieved clinical evidence across different retrieval strategies.
+
+The dataset is available at `results/manual-evaluation/three_strategy_pooled_relevance_grades.csv`.
