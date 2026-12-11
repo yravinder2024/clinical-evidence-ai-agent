@@ -1,0 +1,6 @@
+validation,pass_rate
+non_empty,100.0
+structure,100.0
+citation_consistency,95.0
+evidence_traceability,95.0
+overall_pass,95.0

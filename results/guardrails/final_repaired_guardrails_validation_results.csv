@@ -1,0 +1,21 @@
+question_id,topic,non_empty,structure,citation_consistency,evidence_traceability,overall_pass
+Q01,Penile cancer,True,True,True,True,True
+Q02,Coronary atherectomy,True,True,True,True,True
+Q03,Thoracic transplantation,True,True,True,True,True
+Q04,Chronic liver disease,True,True,True,True,True
+Q05,Psoriasis,True,True,True,True,True
+Q06,Type 2 diabetes,True,True,True,True,True
+Q07,Transplant infections,True,True,True,True,True
+Q08,Immunization,True,True,True,True,True
+Q09,Liver biopsy,True,True,True,True,True
+Q10,Postoperative delirium,True,True,True,True,True
+Q11,Acute kidney injury,True,True,True,True,True
+Q12,Atrial fibrillation and kidney disease,True,True,False,False,False
+Q13,Drug-induced kidney injury,True,True,True,True,True
+Q14,Membranous nephropathy,True,True,True,True,True
+Q15,Colon cancer,True,True,True,True,True
+Q16,Older adult oncology,True,True,True,True,True
+Q17,Cytomegalovirus after transplantation,True,True,True,True,True
+Q18,Crohn's disease,True,True,True,True,True
+Q19,Palliative care,True,True,True,True,True
+Q20,Advanced breast cancer,True,True,True,True,True
