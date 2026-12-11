@@ -31,3 +31,4 @@ flowchart TD
     S[Retrieval and RAG Evaluation] -. Evaluation .-> J
     S -. Evaluation .-> Q
 ```
+For the detailed architecture, see [architecture.md](docs/architecture.md).
